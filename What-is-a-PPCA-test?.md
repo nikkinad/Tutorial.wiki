@@ -1,4 +1,7 @@
-***Principal Component Analysis (PCA)*** is currently the most used statistical technique for analyzing metabolomic data. BUT, PCA is limited by the fact that it is not based on a statistical model.
+### What is PPCA? 
+Start by watching [this](https://www.youtube.com/watch?v=HMOI_lkzW08) video from StatQuest with Josh Starmer.  
+
+PCA or, ***Principal Component Analysis (PCA)***, is currently the most used statistical technique for analyzing data. BUT, PCA is limited by the fact that it is not based on a statistical model.
 
 ***Probabilistic Principal Component Analysis (PPCA)*** introduces a flexible approach to jointly model metabolomic data and additional covariate information.
 
