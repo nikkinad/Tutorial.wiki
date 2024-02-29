@@ -5,5 +5,5 @@ Hi there! This is the homepage for the Microbial Observatory Science Outreach Mo
 #### background
 #### designing a study how to + collecting samples how to 
 #### app tutorial
-#### what does this mean?
+#### [What does any of this mean?](https://github.com/nikkinad/Tutorial/wiki/What-does-any-of-this-mean%3F)
 #### what next??
