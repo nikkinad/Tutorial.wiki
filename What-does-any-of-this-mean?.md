@@ -2,7 +2,7 @@ The Shiny dashboard app might confuse new users, especially those who might not 
 
 # Hogwarts Data 
 
-## Getting Started! 
+## Getting Started 
 For this explanation, we will be using a for-fun Hogwarts set of data! This is a fake scenario modelled to be very similar to the data you will be analyzing. 
 
 *Click [here](https://github.com/nikkinad/Tutorial/blob/main/Hogwarts%20data%20fun.zip) to download the dataset for yourself to play along and learn.* 
@@ -34,6 +34,8 @@ Our first test is the community-wide PPCA test. Read more about PPCA tests and w
 **b.** Notice the second dropdown menu in the middle of the page. This controls the plotting variable. The variable selected will affect how our graphs will look. Select **sample_id** to start. 
 
 **c.** Push the `Plot Samples` and `Plot taxa/function` buttons (highlighted in blue on the image), and wait until the plots load. 
+
+The plot shows us the data in a simple way. PPCA takes our super huge dataset with so many different pieces of information and simplifies them and puts them into categories. When we look at the plot we are comparing two of these categories, and how different they are from each other (or otherwise known as the *variance*). One variable on the plot tells us about the first big group, and the other variable tells us about the second big group. The spread of these variables shows us how different our data points are from each other within the groups. So, if the spread is big, it means the data points in that group are very different from each other. If the spread is small, it means they are more similar to each other.
 
 <details>
   <summary>Wow, so fancy</summary>
