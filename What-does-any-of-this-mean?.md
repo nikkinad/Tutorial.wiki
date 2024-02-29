@@ -27,11 +27,18 @@ Our first test is the community-wide PPCA test. Read more about PPCA tests and w
 
 [What is a PPCA test?](https://github.com/nikkinad/Tutorial/wiki/What-is-a-PPCA-test%3F) 
 
-### How to use: 
+### Using the app: 
 
 **a.** Click on the dropdown menu on the left (highlighted by the yellow box in the image). You can choose any variable to filter by. This changes the filter category, this is not important for this analysis, but will become important later on. 
 
-**b.** Notice the second dropdown menu in the middle of the page. This controls the plotting variable. The variable 
+**b.** Notice the second dropdown menu in the middle of the page. This controls the plotting variable. The variable selected will affect how our graphs will look. Select **sample_id** to start. 
+
+**c.** Push the `Plot Samples` and `Plot taxa/function` buttons (highlighted in blue on the image), and wait until the plots load. 
+
+<details>
+  <summary>Wow, so fancy</summary>
+  <b>WOW, SO BOLD</b>
+</details>
 
 
 
