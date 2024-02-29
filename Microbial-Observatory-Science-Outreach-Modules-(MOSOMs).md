@@ -2,8 +2,8 @@ Hi there! This is the homepage for the Microbial Observatory Science Outreach Mo
 
 ### Get started here: 
 
-/background
-/designing a study how to + /collecting samples how to 
-/app tutorial
-/what does this mean?
-/what next??
+#### background
+#### designing a study how to + collecting samples how to 
+#### app tutorial
+#### what does this mean?
+#### what next??
