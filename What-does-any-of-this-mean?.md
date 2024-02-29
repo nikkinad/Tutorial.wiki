@@ -37,6 +37,8 @@ Our first test is the community-wide PPCA test. Read more about PPCA tests and w
 
 The plot shows us the data in a simple way. PPCA takes our super huge dataset with so many different pieces of information and simplifies them and puts them into categories. When we look at the plot we are comparing two of these categories, and how different they are from each other (or otherwise known as the *variance*). One variable on the plot tells us about the first big group, and the other variable tells us about the second big group. The spread of these variables shows us how different our data points are from each other within the groups. So, if the spread is big, it means the data points in that group are very different from each other. If the spread is small, it means they are more similar to each other.
 
+<img width="1165" alt="image" src="https://github.com/nikkinad/Tutorial/assets/156600327/e4ed68cc-7777-44d0-a2d4-86c66cc05a34">
+
 <details>
   <summary>Wow, so fancy</summary>
   <b>WOW, SO BOLD</b>
