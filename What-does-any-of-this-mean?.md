@@ -34,7 +34,7 @@ Our first test is the community-wide PPCA test. Read more about PPCA tests and w
 
 ### Using the app: 
 
-**a.** Click on the dropdown menu on the left (highlighted by the yellow box in the image). You can choose any variable to filter by. This changes the filter category, this is not important for this analysis, but will become important later on. 
+**a.** Click on the dropdown menu on the left (highlighted by the yellow box in the image above). You can choose any variable to filter by. This changes the filter category, this is not important for this analysis, but will become important later on. 
 
 **b.** Notice the second dropdown menu in the middle of the page. This controls the plotting variable. The variable selected will affect how our graphs will look. Select **sample_id** to start. 
 
@@ -48,6 +48,10 @@ The plot shows us the data in a simple way. PPCA takes our super huge dataset wi
   <summary>Wow, so fancy</summary>
   <b>WOW, SO BOLD</b>
 </details>
+
+
+Start by watching [this](https://www.youtube.com/watch?v=HMOI_lkzW08) video from StatQuest with Josh Starmer. 
+
 
 
 
