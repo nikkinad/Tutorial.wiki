@@ -8,7 +8,7 @@ For this explanation, we will be using a for-fun Hogwarts set of data! This is a
 *Click [here](https://github.com/nikkinad/Tutorial/blob/main/Hogwarts%20data%20fun.zip) to download the dataset for yourself to play along and learn.* 
 
 ### Background
-You go to school at the Hogwarts School of Witchcraft and Wizardry. You started learning about gut microbiomes, and wanted to learn about the differences in gut microbiomes around your school. You wondered what variables contribute to diversity and composition of gut microbiomes among students. 
+In this scenario, you go to school at the Hogwarts School of Witchcraft and Wizardry. You started learning about gut microbiomes, and wanted to learn about the differences in gut microbiomes around your school. You wondered what variables contribute to diversity and composition of gut microbiomes among students. 
 
 To start your experiment, you took random samples from 51 different students across campus. You went to 4 different classes (Potions, Defences Against the Dark Arts, Divination, & Care of Magical Creatures) and randomly sampled people from these classes, all from the same year of studies. 
 
