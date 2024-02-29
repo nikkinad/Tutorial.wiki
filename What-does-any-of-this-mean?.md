@@ -14,7 +14,7 @@ To start your experiment, you took random samples from 51 different students acr
 
 You recorded these students' house and their O.W.L scores. At Hogwarts, all students live in houses, which are similar to university dorms. Students are separated into 4 different houses, Hufflepuff, Slytherin, Ravenclaw, and Gryffindor. O.W.L is a test similar to an SAT tests, and you get a mark depending on how well you do. 
 
-Following that, you sent the samples to us where we performed the DNA amplicon sequencing as explained [here] (). We sent the data back to you, where you then will use the data in the Shiny app to analyze the composition of Hogwarts' microbiome composition. 
+Following that, you sent the samples to us where we performed the [DNA amplicon sequencing](). We sent the data back to you, where you then will use the data in the Shiny app to analyze the composition of Hogwarts' microbiome composition. 
 
 ### App Description
 
@@ -22,12 +22,12 @@ After uploading the 3 parts of Hogwarts Data (the asv, the metadata and the taxo
 
 <img width="1194" alt="Screen Shot 2024-02-28 at 11 13 25 PM" src="https://github.com/nikkinad/Tutorial/assets/156600327/6b420054-8d2d-48f4-a03a-aa40ae6b08f4">
 
-#### Community-Wide PPCA test
+## Community-Wide PPCA test
+Our first test is the community-wide PPCA test. Read more about PPCA tests and why/how there are used here: 
 
 [What is a PPCA test?](https://github.com/nikkinad/Tutorial/wiki/What-is-a-PPCA-test%3F) 
 
-***
-
+### How to use: 
 
 **a.** Click on the dropdown menu on the left (highlighted by the yellow box in the image). You can choose any variable to filter by. This changes the filter category, this is not important for this analysis, but will become important later on. 
 
