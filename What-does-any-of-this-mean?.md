@@ -7,13 +7,8 @@ For this explanation, we will be using a for-fun Hogwarts set of data! This is a
 
 *Click [here](https://github.com/nikkinad/Tutorial/blob/main/Hogwarts%20data%20fun.zip) to download the dataset for yourself to play along and learn.* 
 
-
 ### Background
-In this scenario, you go to school at the Hogwarts School of Witchcraft and Wizardry. 
-
-![image](https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExMmdldGdod3dlZHd6emV2aTMycGszNm85azA1NDNqZ3A5dWd5MTV4NyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/13eD01wPr7iiTC/giphy.gif)
-
-You started learning about gut microbiomes, and wanted to learn about the differences in gut microbiomes around your school. You wondered what variables contribute to diversity and composition of gut microbiomes among students. 
+In this scenario, you go to school at the Hogwarts School of Witchcraft and Wizardry. You started learning about gut microbiomes, and wanted to learn about the differences in gut microbiomes around your school. You wondered what variables contribute to diversity and composition of gut microbiomes among students. 
 
 To start your experiment, you took random samples from 51 different students across campus. You went to 4 different classes (Potions, Defences Against the Dark Arts, Divination, & Care of Magical Creatures) and randomly sampled people from these classes, all from the same year of studies. 
 
@@ -38,20 +33,22 @@ Our first test is the community-wide PPCA test. Read more about PPCA tests and w
 
 **b.** Notice the second dropdown menu in the middle of the page. This controls the plotting variable. The variable selected will affect how our graphs will look. Select **sample_id** to start. 
 
-**c.** Push the `Plot Samples` and `Plot taxa/function` buttons (highlighted in blue on the image), and wait until the plots load. 
+**c.** Push the **`Plot Samples`** and **`Plot taxa/function`** buttons (highlighted in blue on the image above), and wait until the plots load. 
 
-The plot shows us the data in a simple way. PPCA takes our super huge dataset with so many different pieces of information and simplifies them and puts them into categories. When we look at the plot we are comparing two of these categories, and how different they are from each other (or otherwise known as the *variance*). One variable on the plot tells us about the first big group, and the other variable tells us about the second big group. The spread of these variables shows us how different our data points are from each other within the groups. So, if the spread is big, it means the data points in that group are very different from each other. If the spread is small, it means they are more similar to each other.
+This kind of plot shows us the data in a simple way. As you learnt, PPCA takes our massive dataset with so many different pieces of information and simplifies them and puts them into categories. When we look at the plot we are comparing two of these categories, and how different they are from each other (or otherwise known as the *variance*). One variable on the plot tells us about the category, and the other variable tells us about the second category. The spread of these variables shows us how different our data points are from each other within the groups. So, if the spread is big, it means the data points in that group are very different from each other. If the spread is small, it means they are more similar to each other.
+
+After clicking the **`Plot Samples`** and **`Plot taxa/function`** buttons, filtered under **`sample_id`** you should produce a plot similar to this one: 
+
 
 <img width="1165" alt="image" src="https://github.com/nikkinad/Tutorial/assets/156600327/e4ed68cc-7777-44d0-a2d4-86c66cc05a34">
+
+### What does this plot tell us?
+
 
 <details>
   <summary>Wow, so fancy</summary>
   <b>WOW, SO BOLD</b>
 </details>
-
-
-Start by watching [this](https://www.youtube.com/watch?v=HMOI_lkzW08) video from StatQuest with Josh Starmer. 
-
 
 
 
