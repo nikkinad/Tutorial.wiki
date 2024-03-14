@@ -7,11 +7,18 @@ PCA or, **Principal Component Analysis (PCA)**, is currently the most used stati
 
 ## Let's break it down!
 
-Think of it like this: imagine you have a huge collection of pictures of different animals, but you want to find a way to organize them neatly. Say you have counts of different animal pictures in different photobooks (e.g., four elephants (species 1) in the purple book, zero elephants in the red book etc). In this comparison, the animal pictures would be equivalent to different species that may be present and may need to identify. The photo books represent the samples, or the sample sites. In our data, one sample could have come from water or the sand, where in this comparison the sample is a green or red photo book. The count will always be a count. 
-
-
-
 ![image](https://github.com/nikkinad/Tutorial/assets/156600327/3a17fe40-59ee-4b6e-be9b-fb0059265cc0)
+
+Think of it like this: imagine you have a huge collection of pictures of different animals, but you want to find a way to organize them neatly. Say you have counts of different animal pictures in different photobooks (e.g., two pigs in the purple book, zero elephants in the green book etc). 
+
+<img width="568" alt="Screen Shot 2024-03-13 at 4 01 42 PM" src="https://github.com/nikkinad/Tutorial/assets/156600327/4e579b29-8361-40d4-963b-002e0c3a6a81">
+<img width="565" alt="Screen Shot 2024-03-13 at 4 01 49 PM" src="https://github.com/nikkinad/Tutorial/assets/156600327/fe188e3b-abeb-4bab-87b1-e8de751719b8">
+
+In this comparison, the animal pictures would be equivalent to different species that may be present and may need to identify. The photo books represent the samples, or the sample sites. In our data, one sample could have come from water or the sand, where in this comparison the sample is a green or red photo book. The count will always be a count. 
+
+
+
+
 
 ### Here's how it works:
 
