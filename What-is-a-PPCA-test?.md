@@ -7,7 +7,7 @@ PCA or, **Principal Component Analysis (PCA)**, is currently the most used stati
 
 ## Let's break it down!
 
-For example, Think of it like this: imagine you have a huge collection of pictures of different animals, but you want to find a way to organize them neatly. Say you have counts of different animal pictures in different photobooks (e.g., four elephants (species 1) in the purple book, zero elephants in the red book etc). In this comparison, the animal pictures would be equivalent to different species that may be present and may need to identify. The photo books represent the samples, or the sample sites. In our data, one sample could have come from water or the sand, where in this comparison the sample is a green or red photo book. The count will always be a count. 
+Think of it like this: imagine you have a huge collection of pictures of different animals, but you want to find a way to organize them neatly. Say you have counts of different animal pictures in different photobooks (e.g., four elephants (species 1) in the purple book, zero elephants in the red book etc). In this comparison, the animal pictures would be equivalent to different species that may be present and may need to identify. The photo books represent the samples, or the sample sites. In our data, one sample could have come from water or the sand, where in this comparison the sample is a green or red photo book. The count will always be a count. 
 
 
 
