@@ -42,13 +42,47 @@ After clicking the **`Plot Samples`** and **`Plot taxa/function`** buttons, filt
 
 <img width="1165" alt="image" src="https://github.com/nikkinad/Tutorial/assets/156600327/e4ed68cc-7777-44d0-a2d4-86c66cc05a34">
 
-### What does this plot tell us?
+#### Try to answer the following questions based on the plot, and then click to see the answer and see if your answer lines up!
 
+<details> <summary> <b> On the right hand side, what do the s_1, s_10, s_11... represent? </b> </summary>
+<br> This represents the different sample IDs. This would be equivalent to the different people you sampled. Each person would have a unique sample ID, and every sample is assigned a different colour.
 
-<details>
-  <summary>Wow, so fancy</summary>
-  <b>WOW, SO BOLD</b>
 </details>
+
+<details> <summary> <b> Looking at the plot itself, what do you notice about the groupings of the points? </b> </summary>
+<br> Hopefully you should notice distinct groupings of the points between the samples. 
+
+<img src="https://github.com/nikkinad/Tutorial/assets/156600327/49c88e51-73aa-4712-96f7-1cb60e89d063" width="45%" height="45%">
+
+We can see 4 distinct groupings, however the colours don't correlate with the groups,(ie. 1 group is not equal to one colour.) This means that the groupings do not have to do with the sample_ID, but rather some other variable. We will look at other variables later. 
+
+Looking at the Y-axis we can see two distinct groupings; an upper group and a lower group (as highlighted by the yellow and pink boxes.) 
+
+<img src="https://github.com/nikkinad/Tutorial/assets/156600327/39ae7bfa-136e-4487-a8bb-285299b1aeda" width="45%" height="45%">
+
+<details> <summary> What do you think this means in terms of similarity? </summary>
+<br> The points in the upper group are more similar to each other than they are to the lower groups, and vice versa. The points in the lower groupings are more similar to each other than they the other (upper) group. 
+</details>
+
+Looking at the X-axis we can see 3 distinct groupings.
+
+<img src="https://github.com/nikkinad/Tutorial/assets/156600327/767fc7d1-75aa-404b-95b7-b1aa0f5ea86f" width="50%" height="50%">![var 1]
+
+
+We can apply the same logic to these groupings as well. The points in the left hand (dark blue) group are more similar to each other, as well as the points in the right hand (light blue) group are more similar to each other. In the middle group (green), we can see two distinct grouping part of this group. Based on this alignment, these groups are more similar to each other than they are to the other two groups (left and right). 
+</details>
+
+<details> <summary> <b> What do you think the titles mean? </b> </summary>
+<br> 
+</details>
+
+### Moving On
+
+Now that we've look at the sample_ID, lets try another variable and see what effects that may have on it. 
+
+
+
+
 
 
 
