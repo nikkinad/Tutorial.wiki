@@ -3,11 +3,13 @@ Start by watching [this](https://www.youtube.com/watch?v=HMOI_lkzW08) video from
 
 ## A deeper look
 
-PCA or, **Principal Component Analysis (PCA)**, is currently the most used statistical technique for analyzing data. BUT, PCA is limited as it doesn't account for uncertainty in the data. **Probabilistic Principal Component Analysis (PPCA)** is like a more flexible version of PCA. It's used when we're dealing with data that might not be clear or perfect. PPCA is often preferred over traditional PCA, and is the technique we will be focusing on. 
+PCA or, **Principal Component Analysis (PCA)**, is currently the most used statistical technique for analyzing data. Poisson Principal Component Analysis (PPCA) is a method for explaining variance in a dataset affected by Poisson error, which is error that occurs when you measure counts of variables.
 
 ## Let's break it down!
 
-PPCA stands for Probabilistic Principal Component Analysis. It's a mathematical tool used to understand and simplify complex data. Think of it like this: imagine you have a huge collection of pictures of different animals, but you want to find a way to organize them neatly. This is similar to our data, the animals represent the huge number of different samples of the microbiome DNA we have. 
+For example, Think of it like this: imagine you have a huge collection of pictures of different animals, but you want to find a way to organize them neatly. Say you have counts of different animal pictures in different photobooks (e.g., four elephants (species 1) in the purple book, zero elephants in the red book etc). In this comparison, the animal pictures would be equivalent to different species that may be present and may need to identify. The photo books represent the samples, or the sample sites. In our data, one sample could have come from water or the sand, where in this comparison the sample is a green or red photo book. The count will always be a count. 
+
+
 
 ![image](https://github.com/nikkinad/Tutorial/assets/156600327/3a17fe40-59ee-4b6e-be9b-fb0059265cc0)
 
@@ -25,3 +27,13 @@ Essentially, PCA helps us see the big picture by reducing the complexity of the 
 
 So, in essence, PCA is a clever mathematical tool that helps us make sense of large and complex sets of data, finding the most important patterns and simplifying things so we can understand them better.
 PCA is a dimensionality reduction technique that seeks to find the main directions (**principal components**) in which the data varies the most.
+
+
+
+Very basic (simple) summary of PPCA
+
+
+
+We assume counts in samples comes from independent Poisson distributions which represent error in the number of species counted. First, PPCA estimates the means of each Poisson distribution because the mean is closer to the true number of species in each sample than the counts measured which might have errors. We use a log transformation of these estimated means instead of the raw counts to  reduce bias and correct for measurement error.
+
+Second, PPCA performs PCA on the log transformed means to summarize the data using new characteristics constructed from the means. Since there might originally be a large number of species it is very useful to instead look at a small number of new characteristics (or principal components - PCs) of the data. These new PCs are constructed so that they represent the most variation in the data and allow you to predict the species as well as possible.
