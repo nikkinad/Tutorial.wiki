@@ -35,7 +35,7 @@ Our first test is the community-wide PPCA test. Read more about PPCA tests and w
 
 This kind of plot shows us the data in a simple way. As you learnt, PPCA takes our massive dataset with so many different pieces of information and simplifies them and puts them into categories. When we look at the plot we are comparing two of these categories, and how different they are from each other (or otherwise known as the *variance*). One variable on the plot tells us about the category, and the other variable tells us about the second category. The spread of these variables shows us how different our data points are from each other within the groups. So, if the spread is big, it means the data points in that group are very different from each other. If the spread is small, it means they are more similar to each other.
 
-### Sample_ID
+## Sample_ID
 
 After clicking the **`Plot Samples`** and **`Plot taxa/function`** buttons, filtered under **`sample_id`** you should have produced a plot similar to this one: 
 
@@ -87,9 +87,42 @@ We can apply the same logic to these groupings as well. The points in the left h
 <br> 
 </details>
 
-### Date
+## Date
 
-Now that we've look at the sample_ID, lets try another variable and see what effects that may have on it. Following the steps as we did [before](), change the plotting variable to **date**. You should produce a plot similar to this one: 
+Now that we've look at the sample_ID, lets try another variable and see what effects that may have on it. Following the steps as we did [before](https://github.com/nikkinad/Tutorial/wiki/Understanding-the-Shiny-App#community-wide-ppca-test), change the plotting variable to **date**. You should produce a plot similar to this one: 
+
+<img width="900" alt="image" src="https://github.com/nikkinad/Tutorial/assets/156600327/280e2e32-55e7-4ce7-bf05-70da68ed354f">
+
+<details> <summary> <b> What do you think the colours mean? </b> </summary>
+<br> 
+</details>
+
+<details> <summary> <b> What do you think this plot is telling us? </b> </summary>
+<br> 
+</details>
+
+## Class
+
+Again, lets try another variable and see how the plot might change. Following the exact same [steps](https://github.com/nikkinad/Tutorial/wiki/Understanding-the-Shiny-App#community-wide-ppca-test), change the plotting variable to **class**. You should produce a plot similar to this one: 
+
+<img width="900" alt="image" src="https://github.com/nikkinad/Tutorial/assets/156600327/3bb7128c-cfee-4fb5-a994-31d9d79cd2c9">
+
+class=colours 
+explian what means
+
+## O.W.L Grades
+ 
+Again, lets try another variable and see how the plot might change. Following the exact same [steps](https://github.com/nikkinad/Tutorial/wiki/Understanding-the-Shiny-App#community-wide-ppca-test), change the plotting variable to **class**. You should produce a plot similar to this one: 
+<img width="900" alt="image" src="https://github.com/nikkinad/Tutorial/assets/156600327/e8b32eb7-fe85-470f-b138-8449ecac7978">
+## House
+EFFECT SAVE 
+Again, lets try another variable and see how the plot might change. Following the exact same [steps](https://github.com/nikkinad/Tutorial/wiki/Understanding-the-Shiny-App#community-wide-ppca-test), change the plotting variable to **class**. You should produce a plot similar to this one: 
+
+<img width="900" alt="image" src="https://github.com/nikkinad/Tutorial/assets/156600327/a9e6eaad-cb1d-4749-bce7-0c1f57ca0dd2">
+class=colours 
+explian what means
+
+
 
 
 
