@@ -87,9 +87,9 @@ We can apply the same logic to these groupings as well. The points in the left h
 <br> 
 </details>
 
-### Moving On
+### Date
 
-Now that we've look at the sample_ID, lets try another variable and see what effects that may have on it. 
+Now that we've look at the sample_ID, lets try another variable and see what effects that may have on it. Following the steps as we did [before](), change the plotting variable to **date**. You should produce a plot similar to this one: 
 
 
 
