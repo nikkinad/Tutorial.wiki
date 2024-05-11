@@ -1,4 +1,4 @@
-# What is PCA? 
+# Background 
 Start by watching [this](https://www.youtube.com/watch?v=HMOI_lkzW08) video from StatQuest with Josh Starmer. He does a wonderful job explaining how PCA is a method that helps make sense of super messy data by considering different possibilities and uncertainties, giving clearer insights into patterns and relationships within the data.
 
 # A deeper look
