@@ -2,12 +2,12 @@
 
 The Shiny dashboard app might confuse new users, especially those who might not have any prior knowledge about microbiology or statistics, and the information it provides might not seem important at first. But every detail matters, so it's crucial to understand what's happening! Using examples from a set of fake data we may be able fully understand whats actually going on when we perform these tests. 
 
-## Getting Started 
+# Getting Started 
 For this explanation, we will be using a for-fun Hogwarts set of data! This is a fake scenario modelled to be very similar to the data you will be analyzing. 
 
 *Click [here](https://github.com/nikkinad/Tutorial/blob/main/Hogwarts%20data%20fun.zip) to download the dataset for yourself to play along and learn.* 
 
-### Background
+## Background
 In this scenario, you go to school at the Hogwarts School of Witchcraft and Wizardry. You started learning about gut microbiomes, and wanted to learn about the differences in gut microbiomes around your school. You wondered what variables contribute to diversity and composition of gut microbiomes among students. 
 
 To start your experiment, you took random samples from 51 different students across campus. You went to 4 different classes (Potions, Defences Against the Dark Arts, Divination, & Care of Magical Creatures) and randomly sampled people from these classes, all from the same year of studies. 
@@ -16,18 +16,14 @@ You recorded these students' house and their O.W.L scores. At Hogwarts, all stud
 
 Following that, you sent the samples to us where we performed the [DNA amplicon sequencing](). We sent the data back to you, where you then will use the data in the Shiny app to analyze the composition of Hogwarts' microbiome composition. 
 
-### App Description
+# Using the App
 
-After uploading the 3 parts of Hogwarts Data (the asv, the metadata and the taxonomy) into the Shiny app, we're ready to start the analyses.
-
-<img width="1194" alt="Screen Shot 2024-02-28 at 11 13 25 PM" src="https://github.com/nikkinad/Tutorial/assets/156600327/6b420054-8d2d-48f4-a03a-aa40ae6b08f4">
+Make sure you have the [application](https://watermath.shinyapps.io/NGS_dashboard/) open and ready. After uploading the 3 parts of Hogwarts Data (the asv, the metadata and the taxonomy) into the Shiny app [(how do I do that?)](https://github.com/nikkinad/Tutorial/wiki/Computational-Background), we're ready to start the analyses.
 
 ## Community-Wide PPCA test
-Our first test is the community-wide PPCA test. Read more about PPCA tests and why/how there are used here: 
+Our first test is the community-wide PPCA test. Read more about PPCA tests and why/how there are used [here](https://github.com/nikkinad/Tutorial/wiki/What-is-a-PPCA-test%3F). 
 
-[What is a PPCA test?](https://github.com/nikkinad/Tutorial/wiki/What-is-a-PPCA-test%3F) 
-
-### Using the app: 
+<img width="1194" alt="Screen Shot 2024-02-28 at 11 13 25 PM" src="https://github.com/nikkinad/Tutorial/assets/156600327/6b420054-8d2d-48f4-a03a-aa40ae6b08f4">
 
 **a.** Click on the dropdown menu on the left (highlighted by the yellow box in the image above). You can choose any variable to filter by. This changes the filter category, this is not important for this analysis, but will become important later on. 
 
@@ -35,12 +31,16 @@ Our first test is the community-wide PPCA test. Read more about PPCA tests and w
 
 **c.** Push the **`Plot Samples`** and **`Plot taxa/function`** buttons (highlighted in blue on the image above), and wait until the plots load. 
 
+**d.** Now you've just completed your first diversity test! What do you see?
+
 This kind of plot shows us the data in a simple way. As you learnt, PPCA takes our massive dataset with so many different pieces of information and simplifies them and puts them into categories. When we look at the plot we are comparing two of these categories, and how different they are from each other (or otherwise known as the *variance*). One variable on the plot tells us about the category, and the other variable tells us about the second category. The spread of these variables shows us how different our data points are from each other within the groups. So, if the spread is big, it means the data points in that group are very different from each other. If the spread is small, it means they are more similar to each other.
 
-After clicking the **`Plot Samples`** and **`Plot taxa/function`** buttons, filtered under **`sample_id`** you should produce a plot similar to this one: 
+### Sample_ID
+
+After clicking the **`Plot Samples`** and **`Plot taxa/function`** buttons, filtered under **`sample_id`** you should have produced a plot similar to this one: 
 
 
-<img width="1165" alt="image" src="https://github.com/nikkinad/Tutorial/assets/156600327/e4ed68cc-7777-44d0-a2d4-86c66cc05a34">
+<img width="900" alt="image" src="https://github.com/nikkinad/Tutorial/assets/156600327/e4ed68cc-7777-44d0-a2d4-86c66cc05a34">
 
 #### Try to answer the following questions based on the plot, and then click to see the answer and see if your answer lines up!
 
@@ -50,23 +50,35 @@ After clicking the **`Plot Samples`** and **`Plot taxa/function`** buttons, filt
 </details>
 
 <details> <summary> <b> Looking at the plot itself, what do you notice about the groupings of the points? </b> </summary>
-<br> Hopefully you should notice distinct groupings of the points between the samples. 
+<br> 
 
-<img src="https://github.com/nikkinad/Tutorial/assets/156600327/49c88e51-73aa-4712-96f7-1cb60e89d063" width="45%" height="45%">
+Hopefully you should some notice **distinct groupings** of the points between the samples. 
+$~$
 
-We can see 4 distinct groupings, however the colours don't correlate with the groups,(ie. 1 group is not equal to one colour.) This means that the groupings do not have to do with the sample_ID, but rather some other variable. We will look at other variables later. 
+**Looking at the plot**, we can see 4 distinct groupings, however the colours don't correlate with the groups,(ie. 1 group is a variety of colours instead of 1 single colour.) Applying what we leant about PPCA, we know that this means that the groupings are not influenced by sample_ID, but rather some other variable. We will look at other variables later.
 
-Looking at the Y-axis we can see two distinct groupings; an upper group and a lower group (as highlighted by the yellow and pink boxes.) 
+<img width="600" alt="image" src="https://github.com/nikkinad/Tutorial/assets/156600327/49c88e51-73aa-4712-96f7-1cb60e89d063">
 
-<img src="https://github.com/nikkinad/Tutorial/assets/156600327/39ae7bfa-136e-4487-a8bb-285299b1aeda" width="45%" height="45%">
+$~$
+
+
+$~$
+
+
+**Looking at the Y-axis**, we can see two distinct groupings; an upper group and a lower group (as highlighted by the yellow and pink boxes.) 
+
+<img width="600" alt="image" src="https://github.com/nikkinad/Tutorial/assets/156600327/39ae7bfa-136e-4487-a8bb-285299b1aeda">
 
 <details> <summary> What do you think this means in terms of similarity? </summary>
 <br> The points in the upper group are more similar to each other than they are to the lower groups, and vice versa. The points in the lower groupings are more similar to each other than they the other (upper) group. 
 </details>
 
-Looking at the X-axis we can see 3 distinct groupings.
+$~$
 
-<img src="https://github.com/nikkinad/Tutorial/assets/156600327/767fc7d1-75aa-404b-95b7-b1aa0f5ea86f" width="50%" height="50%">![var 1]
+
+**Looking at the X-axis** we can see 3 distinct groupings.
+
+<img width="600" alt="image" src="https://github.com/nikkinad/Tutorial/assets/156600327/767fc7d1-75aa-404b-95b7-b1aa0f5ea86f">
 
 
 We can apply the same logic to these groupings as well. The points in the left hand (dark blue) group are more similar to each other, as well as the points in the right hand (light blue) group are more similar to each other. In the middle group (green), we can see two distinct grouping part of this group. Based on this alignment, these groups are more similar to each other than they are to the other two groups (left and right). 
