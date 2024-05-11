@@ -69,6 +69,6 @@ Also, PCA can make other fancy computer programs work better. By simplifying the
 
 So, in essence, PCA is a clever mathematical tool that helps us make sense of large and complex sets of data, finding the most important patterns and simplifying things so we can understand them better.
 
-## [Return]() to start your own PPCA analysis now! 
+## [Return](https://github.com/nikkinad/Tutorial/wiki/Understanding-the-Shiny-App#community-wide-ppca-test) to start your own PPCA analysis now! 
 
 
