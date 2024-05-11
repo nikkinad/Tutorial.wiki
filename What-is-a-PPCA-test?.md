@@ -25,7 +25,7 @@ If we were to compare the sticker books to the data set you've collected and ana
 
 ## Data Collection:
 
-First, we turn the data into a readable dataset, called a **matrix**. In the matrix, we'd have a list of all the samples and the characteristics. Each row in the matrix would represent one species, and each column would represent a different characteristic of the animal in the picture, like its size, color, or shape, and the sticker book it was in. For the real data set and analysis, it will be in [.csv](https://github.com/nikkinad/Tutorial/wiki/Background-about-csv-files-and-other-computational-terms) file format, but that can be tricky to read, so we'll look at in in table form. 
+First, we turn the data into a readable dataset, called a **matrix**. In the matrix, we'd have a list of all the samples and the characteristics. Each row in the matrix would represent one species, and each column would represent a different characteristic of the animal in the picture, like its size, color, or shape, and the sticker book it was in. For the real data set and analysis, it will be in [.csv](https://github.com/nikkinad/Tutorial/wiki/Computational-Background) file format, but that can be tricky to read, so we'll look at in in table form. 
 $~$
 
 <img width="750" alt="image" src="https://github.com/nikkinad/Tutorial/assets/156600327/41bd99d8-7c2f-4419-9b83-ad0e86c7431c">
