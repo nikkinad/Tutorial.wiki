@@ -42,7 +42,7 @@ After clicking the **`Plot Samples`** and **`Plot taxa/function`** buttons, filt
 
 <img width="900" alt="image" src="https://github.com/nikkinad/Tutorial/assets/156600327/e4ed68cc-7777-44d0-a2d4-86c66cc05a34">
 
-**Try to answer the following questions based on the plot, and then click to see the answer and see if your answer lines up!**
+### _Try to answer the following questions based on the plot, and then click to see the answer and see if your answer lines up!_
 
 <details> <summary> <b> On the right hand side, what do the s_1, s_10, s_11... represent? </b> </summary>
 <br> This represents the different sample IDs. This would be equivalent to the different people you sampled. Each person would have a unique sample ID, and every sample is assigned a different colour.
