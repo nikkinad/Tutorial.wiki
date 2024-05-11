@@ -75,13 +75,12 @@ $~$
 
 $~$
 
-
 **Looking at the X-axis** we can see 3 distinct groupings.
 
 <img width="600" alt="image" src="https://github.com/nikkinad/Tutorial/assets/156600327/767fc7d1-75aa-404b-95b7-b1aa0f5ea86f">
 
 
-We can apply the same logic to these groupings as well. The points in the left hand (dark blue) group are more similar to each other, as well as the points in the right hand (light blue) group are more similar to each other. In the middle group (green), we can see two distinct grouping part of this group. Based on this alignment, these groups are more similar to each other than they are to the other two groups (left and right). 
+We can apply the same logic to these groupings as well. The points in the left hand (dark blue) group are more similar to each other, as well as the points in the right hand (light blue) group are more similar to each other. In the middle group (green), we can also see two distinct groupings as part of this individual group, like we just looked at (upper and lower). Based on this alignment, the upper and lower groups inside the green groups are more similar to each other than they are to the other two groups (dark blue and light blue). 
 </details>
 
 <details> <summary> <b> What do you think the titles mean? </b> </summary>
