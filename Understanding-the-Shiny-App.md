@@ -18,7 +18,7 @@ Following that, you sent the samples to us where we performed the [DNA amplicon 
 
 # Using the App
 
-Make sure you have the [application](https://watermath.shinyapps.io/NGS_dashboard/) open and ready. After uploading the 3 parts of Hogwarts Data (the asv, the metadata and the taxonomy) into the Shiny app [(how do I do that?)](https://github.com/nikkinad/Tutorial/wiki/Computational-Background), we're ready to start the analyses.
+Make sure you have the [application](https://watermath.shinyapps.io/NGS_dashboard/) open and ready. After uploading the 3 parts of Hogwarts Data (the asv, the metadata and the taxonomy) into the Shiny app [(how do I do that?)](https://github.com/nikkinad/Tutorial/wiki/Computational-Basics), we're ready to start the analyses.
 
 ## Community-Wide PPCA test
 Our first test is the community-wide PPCA test. Read more about PPCA tests and why/how there are used [here](https://github.com/nikkinad/Tutorial/wiki/What-is-a-PPCA-test%3F). 
